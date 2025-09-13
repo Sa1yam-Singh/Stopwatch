@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Stopwatch</title>
+    <link rel="stylesheet" href="stopwatch.css">
+</head>
+<body>
+    <div class="container">
+        <div class="stopwatch-wrapper">
+            <h1>Stopwatch</h1>
+            
+            <!-- Main timer display -->
+            <div class="timer-display">
+                <span id="minutes">00</span>:
+                <span id="seconds">00</span>:
+                <span id="milliseconds">00</span>
+            </div>
+            
+            <!-- Control buttons -->
+            <div class="controls">
+                <button id="startPauseBtn" class="btn start">Start</button>
+                <button id="resetBtn" class="btn reset">Reset</button>
+                <button id="lapBtn" class="btn lap" disabled>Lap</button>
+            </div>
+            
+            <!-- Lap times section -->
+            <div class="lap-section">
+                <div class="lap-header">
+                    <h3>Lap Times</h3>
+                    <button id="clearLapsBtn" class="btn clear-laps">Clear All</button>
+                </div>
+                <div id="lapTimes" class="lap-times">
+                    <!-- Lap times will be displayed here -->
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="stopwatch.js"></script>
+</body>
+</html>
